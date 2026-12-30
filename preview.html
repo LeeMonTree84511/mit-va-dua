@@ -1,0 +1,47 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Xem thử · Mít và Dưa</title>
+<style>
+/* From Uiverse.io by Smit-Prajapati - https://uiverse.io/Smit-Prajapati/swift-liger-76
+MIT License, Copyright (c) Smit-Prajapati (Smit Prajapati) */
+*{box-sizing:border-box}body{font:16px system-ui;background:#e5f2fd;color:#184060;margin:0;padding:32px 12px;text-align:center}a{color:#165481}
+.md-login{max-width:350px;background:linear-gradient(0deg,white,#f4f7fb);border-radius:40px;padding:25px 35px;border:5px solid white;box-shadow:#85bdd7e0 0 30px 30px -20px;margin:20px auto 72px;text-align:left}
+.md-login h2{text-align:center;font-weight:900;font-size:30px;color:#1089d3;margin:0}
+.md-login form{margin-top:20px}
+.md-field{width:100%;background:white;border:none;padding:15px 20px;border-radius:20px;margin-top:15px;box-shadow:#cff0ff 0 10px 10px -5px;border-inline:2px solid transparent}
+.md-field::placeholder{color:#aaa}
+.md-field:focus{outline:none;border-inline:2px solid #12b1d1}
+.md-login a{font-size:11px;color:#0099ff;text-decoration:none;display:block;margin:10px 0 0 10px}
+.md-submit{display:block;width:100%;font-weight:bold;background:linear-gradient(45deg,#1089d3,#12b1d1);color:white;padding-block:15px;margin:20px auto;border-radius:20px;box-shadow:#85bdd7e0 0 20px 10px -15px;border:none;transition:all .2s ease-in-out}
+.md-submit:hover{transform:scale(1.03);box-shadow:#85bdd7e0 0 23px 10px -20px}
+.md-submit:active{transform:scale(.95);box-shadow:#85bdd7e0 0 15px 10px -10px}
+.md-login small{display:block;text-align:center;margin-top:25px;font-size:10px;color:#aaa}
+.md-brands{display:flex;justify-content:center;gap:15px;margin-top:5px}
+.md-brands button{background:linear-gradient(45deg,black,#707070);border:5px solid white;padding:5px;border-radius:50%;width:40px;aspect-ratio:1;display:grid;place-content:center;box-shadow:#85bdd7e0 0 12px 10px -8px;transition:all .2s ease-in-out;color:white;font:bold 16px Arial}
+.md-brands button:hover{transform:scale(1.2)}.md-brands button:active{transform:scale(.9)}
+.md-login a:last-child{text-align:center;margin:15px 0 0;font-size:9px}
+button,input[type=submit]{cursor:pointer}
+/* From Uiverse.io by wilsondesouza - https://uiverse.io/wilsondesouza/brave-earwig-75
+MIT License, Copyright (c) PriyanshuGupta28 (Priyanshu Gupta), wilsondesouza (Wilson Souza) */
+.md-social{list-style:none;display:flex;align-items:center;justify-content:center;padding:0}
+.md-social li{margin:0 10px;position:relative}
+.md-social span{position:absolute;top:-30px;left:50%;transform:translateX(-50%);color:white;padding:6px 10px;border-radius:5px;opacity:0;visibility:hidden;font-size:14px;transition:all .3s ease;background:var(--fill)}
+.md-social li:is(:hover,:focus-within) span{opacity:1;visibility:visible;top:-50px}
+.md-social a{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;color:#4d4d4d;background:white;transition:all .3s ease-in-out}
+.md-social a:is(:hover,:focus-visible){box-shadow:3px 2px 45px #0002;color:white}
+.md-social svg{position:relative;z-index:1;width:30px;height:30px;fill:currentColor}
+.md-social a:before{content:"";position:absolute;bottom:0;left:0;width:100%;height:0;background:var(--fill);transition:all .3s ease-in-out}
+.md-social a:is(:hover,:focus-visible):before{height:100%}
+@media(prefers-reduced-motion:reduce){*,:before{transition:none!important}}
+</style>
+<a href="index.html">← Mít và Dưa</a><h1>Xem thử giao diện</h1><p id=info role=status>Chưa kết nối tài khoản. Chỉ dùng dữ liệu mẫu.</p>
+<div class=md-login><h2>Sign In</h2><form autocomplete=off onsubmit="return false">
+<input class=md-field type=email required placeholder="E-mail" aria-label="E-mail" autocomplete=off>
+<input class=md-field type=password required placeholder=Password aria-label="Password" autocomplete=new-password>
+<a href="#info">Forgot Password ?</a><input class=md-submit type=submit value="Sign In"></form>
+<small>Or Sign in with</small><div class=md-brands><button aria-label=Google>G</button><button aria-label=Apple><svg height="16" viewBox="0 0 24 24" fill="white"><path d="M17 0q0 5-5 6 0-5 5-6M12 7C4 3 0 11 5 20Q8 25 12 22Q18 26 21 16Q15 12 20 8Q17 5 12 7"/></svg></button><button aria-label=X>𝕏</button></div>
+<a href="#info">Learn user licence agreement</a></div>
+<ul class=md-social>
+<li style="--fill:#0274b3"><a href="https://linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 30 30"><rect width="30" height="30" rx="3"/><text x="2" y="24" font-family="Arial" font-size="26" font-weight="bold" fill="var(--cut)">in</text></svg></a><span>LinkedIn</span></li><li style="--fill:#24262a"><a href="https://github.com/" aria-label="GitHub"><svg viewBox="0 0 30 30"><path transform="scale(1.875)" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a><span>GitHub</span></li><li style="--fill:linear-gradient(45deg,#405de6,#5b51db,#b33ab4,#c135b4,#e1306c,#fd1f1f)"><a href="https://instagram.com/" aria-label="Instagram"><svg viewBox="0 0 30 30"><g stroke="currentColor" stroke-width="2.7" fill="none"><rect x="1.5" y="1.5" width="27" height="27" rx="8"/><circle cx="15" cy="15" r="6.4"/></g><circle cx="23" cy="7" r="1.8"/></svg></a><span>Instagram</span></li><li style="--fill:red"><a href="https://youtube.com/" aria-label="Youtube"><svg viewBox="0 0 30 30"><path fill-rule="evenodd" d="M5 4Q0 4 0 10V20Q0 26 5 26H25Q30 26 30 20V10Q30 4 25 4ZM12 10V20L20 15Z"/></svg></a><span>Youtube</span></li>
+</ul><style>.md-social a{--cut:white}.md-social a:is(:hover,:focus-visible){--cut:var(--fill)}</style>
+<script>const demo=()=>document.getElementById('info').textContent='Đây là bản xem thử. Không có dữ liệu nào được gửi đi.'
+document.querySelector('form').onsubmit=e=>{e.preventDefault();e.target.reset();demo()}
+document.querySelectorAll('.md-login button,.md-login a').forEach(b=>b.onclick=demo)</script></html>
